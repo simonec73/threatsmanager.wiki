@@ -9,6 +9,8 @@
 
 The Roadmap Property Provider is used to retrieve and show additional information in the Roadmap, associated to a Mitigation.
 
+The Roadmap Panel is a [IPanel](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/Extensions/Panels/IPanel.cs) implemented in Threats Manager Studio standard Extensions, which allows to define a Roadmap for Mitigations. For more information, please refer to [Roadmap - Threats Manager Studio](https://threatsmanager.com/training/advanced/threats-and-mitigations/roadmap/). IPanels are created by [[IPanelFactory]].
+
 # Reference Implementations
 
 Reference implementation for IRoadmapPropertyProvider is available in [IterationRoadmapProvider.cs](https://github.com/simonec73/threatsmanager/blob/master/Sources/Extensions/ThreatsManager.DevOps/RoadmapProviders/IterationRoadmapProvider.cs) from project ThreatsManager.DevOps. 
