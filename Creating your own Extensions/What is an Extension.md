@@ -2,7 +2,7 @@ Extensions are modules that extend the interface and behavior of a solution buil
 
 They are typically built as .NET classes, using a language like C# or Visual Basic .NET. Currently, they are built with .NET Framework 4.7.2 or .NET Core 3.1. 
 
-Extensions implement an interface among those specified in [Extension Types](Extension Types/Types of Extensions.md), and are also decorated with attribute [Extension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/ExtensionAttribute.cs). For example, consider this extract from the [samples in the repo](https://github.com/simonec73/threatsmanager/blob/master/Samples/SampleExtensions/Actions/ConvertNameToUpperAction.cs).
+Extensions implement an interface among those specified in [[Extension Types|Types of Extensions]], and are also decorated with attribute [Extension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/ExtensionAttribute.cs). For example, consider this extract from the [samples in the repo](https://github.com/simonec73/threatsmanager/blob/master/Samples/SampleExtensions/Actions/ConvertNameToUpperAction.cs).
 
 ```c#
 [Extension("AEFC2C88-6D98-47BA-9A7E-27C7F5855D0F", "Convert Name to Upper Case Context Aware Action", 100, ExecutionMode.Simplified)]
@@ -17,9 +17,9 @@ The Extension attribute requires four different parameters:
 - The **ID** of the Extension, typically a Guid as string.
 - The **Description** of the Extension.
 - The **Priority** of the Extension, where 1 represents the highest priority.
-- The minimal **[Execution Mode](Extension Types/The Execution Mode.md)** for the Extension.
+- The minimal **[[Execution Mode|The Execution Mode]]** for the Extension.
 
-For more information on the Extension attribute, please consult the [specific page](Extension Types/The Extension Attribute.md) in the Wiki.
+For more information on the Extension attribute, please consult the [[specific page|The Extension Attribute]] in the Wiki.
 
 # Extension Containers
 
@@ -60,15 +60,15 @@ After having loaded the Extension library, the Engine decides which Extensions t
 
 - The class must be decorated with the ExtensionAttribute.
 - The ExtensionAttribute must have a minimal Execution Mode equal or more restrictive than the current one. For example, if the current mode is Simplified, then classes marked with the Expert or Pioneer Execution Mode will not be loaded, while those marked with Business, Management or Simplified will be loaded.
-- The class must implement an interface derived from [IExtension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/Extensions/IExtension.cs). A list of those interfaces is in [Extension Types](Extension Types/Types of Extensions.md).
+- The class must implement an interface derived from [IExtension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/Extensions/IExtension.cs). A list of those interfaces is in [[Extension Types|Types of Extensions]].
 - The class must not be explicitly disabled.
 
 After an Extension is loaded, it cannot be unloaded for example as a result of reconfiguring the Engine: you need to restart the host to apply the changes.
 
 # How Extensions are executed
 
-Some Extensions are executed automatically at specific moments, while others are executed as a result of the interaction of the user with the host. For example, [Extension Initializers](Extension Types/Initializers and Finalizers/IExtensionInitializer.md) are automatically executed when the Extension is loaded. On the other hand, [Main Ribbon Extensions](Extension Types/Interface Elements/IMainRibbonExtension.md) define main actions which for instance are surfaced as Ribbon Buttons in Threats Manager Studio.
+Some Extensions are executed automatically at specific moments, while others are executed as a result of the interaction of the user with the host. For example, [[Extension Initializers|IExtensionInitializer]] are automatically executed when the Extension is loaded. On the other hand, [[Main Ribbon Extensions|IMainRibbonExtension]] define main actions which for instance are surfaced as Ribbon Buttons in Threats Manager Studio.
 
-Other Extensions are executed during specific moments of the lifetime of the Threat Model. For example, [Initializers](Extension Types/Initializers and Finalizers/IInitializer.md) are executed when a new Threat Model is created, while [Post Load Processors](Extension Types/Initializers and Finalizers/IPostLoadProcessor.md) are executed after a Threat Model has been loaded. There is even the possibility to execute an Extension before saving the Threat Model, with [Before Save Processor](Extension Types/Initializers and Finalizers/IBeforeSaveProcessor.md).
+Other Extensions are executed during specific moments of the lifetime of the Threat Model. For example, [[Initializers|IInitializer]] are executed when a new Threat Model is created, while [[Post Load Processors|IPostLoadProcessor]] are executed after a Threat Model has been loaded. There is even the possibility to execute an Extension before saving the Threat Model, with [[Before Save Processor|IBeforeSaveProcessor]].
 
-For more information, please refer to [Extension Types](Extension Types/Types of Extensions.md).
+For more information, please refer to [[Extension Types|Types of Extensions]].
