@@ -2,7 +2,7 @@ Extensions are modules that extend the interface and behavior of a solution buil
 
 They are typically built as .NET classes, using a language like C# or Visual Basic .NET. Currently, they are built with .NET Framework 4.7.2 or .NET Core 3.1. 
 
-Extensions implement an interface among those specified in [[Extension Types|Types of Extensions]], and are also decorated with attribute [Extension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/ExtensionAttribute.cs). For example, consider this extract from the [samples in the repo](https://github.com/simonec73/threatsmanager/blob/master/Samples/SampleExtensions/Actions/ConvertNameToUpperAction.cs).
+Extensions implement an interface among those specified in [[Extension Types|Types-of-Extensions]], and are also decorated with attribute [Extension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/ExtensionAttribute.cs). For example, consider this extract from the [samples in the repo](https://github.com/simonec73/threatsmanager/blob/master/Samples/SampleExtensions/Actions/ConvertNameToUpperAction.cs).
 
 ```c#
 [Extension("AEFC2C88-6D98-47BA-9A7E-27C7F5855D0F", "Convert Name to Upper Case Context Aware Action", 100, ExecutionMode.Simplified)]
