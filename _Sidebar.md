@@ -2,7 +2,7 @@
 
 - [[The Object Model]]
 
-- [[Creating your own Extensions]]
+- Creating your own Extensions
 
   - [[What is an Extension]]
   - [[Types of Extensions]]
