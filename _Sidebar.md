@@ -1,6 +1,6 @@
 - [[Home]]
 
-- [[The Object Model]]
+- The Object Model
 
 - Creating your own Extensions
 
@@ -35,6 +35,8 @@
       - [[IDevOpsConnectorFactory]]
     - [[Quality Library]]
       - [[IQualityAnalyzer]]
+
+- Rehosting the Engine
 
   
 

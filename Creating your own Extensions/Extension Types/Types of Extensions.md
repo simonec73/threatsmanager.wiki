@@ -1,4 +1,4 @@
-Threats Manager Platform supports various types of Extensions. If you need to understand what are Extensions and the generic aspects of creating your custom Extensions, please refer to [Types of Extensions](../Types of Extensions.md)
+Threats Manager Platform supports various types of Extensions. If you need to understand what are Extensions and the generic aspects of creating your custom Extensions, please refer to [Types of Extensions](Types of Extensions.md)
 
 
 
