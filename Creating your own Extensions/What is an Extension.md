@@ -2,7 +2,7 @@ Extensions are modules that extend the interface and behavior of a solution buil
 
 They are typically built as .NET classes, using a language like C# or Visual Basic .NET. Currently, they are built with .NET Framework 4.7.2 or .NET Core 3.1. 
 
-Extensions implement an interface among those specified in [[Extension Types|Types of Extensions]], and are also decorated with attribute [Extension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/ExtensionAttribute.cs). For example, consider this extract from the [samples in the repo](https://github.com/simonec73/threatsmanager/blob/master/Samples/SampleExtensions/Actions/ConvertNameToUpperAction.cs).
+Extensions implement an interface among those specified in [Extension Types](https://github.com/simonec73/threatsmanager/wiki/Types-of-Extensions), and are also decorated with attribute [Extension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/ExtensionAttribute.cs). For example, consider this extract from the [samples in the repo](https://github.com/simonec73/threatsmanager/blob/master/Samples/SampleExtensions/Actions/ConvertNameToUpperAction.cs).
 
 ```c#
 [Extension("AEFC2C88-6D98-47BA-9A7E-27C7F5855D0F", "Convert Name to Upper Case Context Aware Action", 100, ExecutionMode.Simplified)]
@@ -60,7 +60,7 @@ After having loaded the Extension library, the Engine decides which Extensions t
 
 - The class must be decorated with the ExtensionAttribute.
 - The ExtensionAttribute must have a minimal Execution Mode equal or more restrictive than the current one. For example, if the current mode is Simplified, then classes marked with the Expert or Pioneer Execution Mode will not be loaded, while those marked with Business, Management or Simplified will be loaded.
-- The class must implement an interface derived from [IExtension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/Extensions/IExtension.cs). A list of those interfaces is in [[Extension Types|Types of Extensions]].
+- The class must implement an interface derived from [IExtension](https://github.com/simonec73/threatsmanager/blob/master/Sources/ThreatsManager.Interfaces/Extensions/IExtension.cs). A list of those interfaces is in [Extension Types](https://github.com/simonec73/threatsmanager/wiki/Types-of-Extensions).
 - The class must not be explicitly disabled.
 
 After an Extension is loaded, it cannot be unloaded for example as a result of reconfiguring the Engine: you need to restart the host to apply the changes.
@@ -71,4 +71,4 @@ Some Extensions are executed automatically at specific moments, while others are
 
 Other Extensions are executed during specific moments of the lifetime of the Threat Model. For example, [[Initializers|IInitializer]] are executed when a new Threat Model is created, while [[Post Load Processors|IPostLoadProcessor]] are executed after a Threat Model has been loaded. There is even the possibility to execute an Extension before saving the Threat Model, with [[Before Save Processor|IBeforeSaveProcessor]].
 
-For more information, please refer to [[Extension Types|Types of Extensions]].
+For more information, please refer to [Extension Types](https://github.com/simonec73/threatsmanager/wiki/Types-of-Extensions).
