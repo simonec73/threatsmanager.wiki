@@ -49,9 +49,9 @@ Standard Extensions are defined in ThreatsManager.Interfaces. They are the found
 
 # Extensions defined in the ThreatsManager.Quality
 
-| Extension Name   | Main Interface      | Description                                                  |
-| ---------------- | ------------------- | ------------------------------------------------------------ |
-| Quality Analyzer | [[IQualityAnalyzer] | Interface that defines a module to analyze the Threat Model and determine potential quality issues. |
+| Extension Name   | Main Interface       | Description                                                  |
+| ---------------- | -------------------- | ------------------------------------------------------------ |
+| Quality Analyzer | [[IQualityAnalyzer]] | Interface that defines a module to analyze the Threat Model and determine potential quality issues. |
 
 
 
