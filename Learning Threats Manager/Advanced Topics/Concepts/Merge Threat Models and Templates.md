@@ -1,25 +1,13 @@
 Merge Threat Models and Templates
 =================================
 
-Pioneer
-
-Visible
-
-Expert
-
-Visible
-
-Simplified
-
-Visible
-
-Management
-
-Hidden
-
-Business
-
-Hidden
+| Execution Mode | Visibility |
+| -------------- | ---------- |
+| Pioneer        | Visible    |
+| Expert         | Visible    |
+| Simplified     | Visible    |
+| Management     | Hidden     |
+| Business       | Hidden     |
 
 Execution Mode visibility.
 
